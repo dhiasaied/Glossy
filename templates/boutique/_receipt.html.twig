@@ -1,0 +1,22 @@
+<div class="receipt" id="receipt" role="dialog" aria-modal="true" aria-label="Beauty receipt" hidden>
+    <div class="receipt__backdrop" data-receipt-close></div>
+    <div class="receipt__printer">
+        <div class="receipt__slot"><i></i></div>
+        <div class="receipt__clip">
+            <article class="receipt__paper" id="receipt-paper">
+                <button class="receipt__x" type="button" data-receipt-close aria-label="Close receipt">✕</button>
+                <p class="receipt__brand">glossy</p>
+                <p class="receipt__title">Beauty receipt</p>
+                <p class="receipt__sub">Your Glossy selection</p>
+                <div class="receipt__thumbs" id="receipt-thumbs"></div>
+                <ul class="receipt__lines" id="receipt-lines"></ul>
+                <dl class="receipt__totals" id="receipt-totals"></dl>
+                <p class="receipt__ship" id="receipt-ship"></p>
+                <div class="receipt__barcode" id="receipt-barcode"></div>
+                <p class="receipt__meta" id="receipt-meta"></p>
+                <button class="btn btn--plum btn--full" type="button" id="receipt-pay">Place demo order · <span id="receipt-total"></span></button>
+                <p class="receipt__done" id="receipt-done" hidden>✓ Order placed — thank you for glowing with Glossy.</p>
+            </article>
+        </div>
+    </div>
+</div>

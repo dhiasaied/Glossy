@@ -1,0 +1,38 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ initialProduct ? initialProduct.name ~ ' — Glossy' : 'Glossy — A little more glow' }}{% endblock %}
+{% block description %}{{ initialProduct ? initialProduct.description|slice(0, 155) : 'Step into Glossy, a 3D beauty boutique — browse the counter, pick your shade and print your beauty receipt.' }}{% endblock %}
+
+{% block body %}
+    {# One WebGL canvas for the whole page; every 3D "view" is scissored into a DOM placeholder. #}
+    <canvas id="gl-canvas" aria-hidden="true"></canvas>
+
+    {% include 'boutique/_loader.html.twig' %}
+    {% include 'boutique/_header.html.twig' %}
+
+    <main id="smooth-content">
+        {% include 'boutique/_hero.html.twig' %}
+        {% include 'boutique/_ritual.html.twig' %}
+        {% include 'boutique/_edit.html.twig' %}
+        {% include 'boutique/_philosophy.html.twig' %}
+    </main>
+
+    {% include 'boutique/_footer.html.twig' %}
+    {% include 'boutique/_detail.html.twig' %}
+    {% include 'boutique/_bag.html.twig' %}
+    {% include 'boutique/_receipt.html.twig' %}
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <img class="toast__thumb" alt="">
+        <div class="toast__text"><strong></strong><span></span></div>
+        <button class="toast__action" type="button" data-scroll-to="#ritual">View ritual</button>
+    </div>
+
+    <script type="application/json" id="gl-data">{{ {
+        products: products,
+        initialProduct: initialProduct ? initialProduct.slug : null,
+        api: { quote: path('api_quote'), checkout: path('api_checkout') },
+        productUrl: path('product', { slug: 'product-slug' }),
+        homeUrl: path('home'),
+    }|json_encode(constant('JSON_HEX_TAG') b-or constant('JSON_HEX_AMP'))|raw }}</script>
+{% endblock %}

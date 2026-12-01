@@ -1,0 +1,8 @@
+{# Euro price: €24.50 #}
+{% macro eur(cents) %}€{{ (cents / 100)|number_format(2, '.', ',') }}{% endmacro %}
+
+{# Current price, with the regular price struck through when on offer. #}
+{% macro price(p) %}
+    {%- set sku = p.variants is not empty ? (p.variants|filter(v => v.code == p.defaultVariant)|first) : p -%}
+    <span class="price"><b>{{ _self.eur(sku.price) }}</b>{% if sku.retailPrice > sku.price %} <s>{{ _self.eur(sku.retailPrice) }}</s>{% endif %}</span>
+{%- endmacro %}

@@ -1,0 +1,31 @@
+{% import 'boutique/_macros.html.twig' as m %}
+<section class="hero" id="hero" data-view="boutique" aria-label="The Glossy counter">
+    <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow">Glossy · Skincare &amp; Make-up</p>
+        <h1 class="hero__title" id="hero-title">A little more glow.</h1>
+        <p class="hero__sub">Pick it up, spin it round, drop it in your basket.</p>
+    </div>
+
+    {# Product label cards — positioned every frame from the 3D counter. #}
+    <div class="labels" id="labels">
+        {% for p in products %}
+            <div class="label" data-slug="{{ p.slug }}">
+                <button class="label__name" type="button" data-open="{{ p.slug }}">{{ p.name }}</button>
+                <span class="label__meta">{{ m.price(p) }}</span>
+                <button class="label__add" type="button" data-add="{{ p.slug }}" aria-label="Add {{ p.name }} to bag">+</button>
+            </div>
+        {% endfor %}
+    </div>
+
+    <div class="hero__controls">
+        <button class="pill pill--ghost" type="button" data-scroll-to="#edit">
+            <span class="pill__dot"></span> View all products
+        </button>
+        <div class="stepper" role="group" aria-label="Browse the counter">
+            <button class="stepper__btn" id="counter-prev" type="button" aria-label="Previous product">‹</button>
+            <span class="stepper__count"><b id="counter-index">01</b> / {{ '%02d'|format(products|length) }}</span>
+            <button class="stepper__btn" id="counter-next" type="button" aria-label="Next product">›</button>
+        </div>
+    </div>
+    <p class="hero__hint">Drag the counter · Click a product</p>
+</section>

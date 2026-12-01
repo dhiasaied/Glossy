@@ -1,0 +1,673 @@
+{
+    "currency": "EUR",
+    "products": [
+        {
+            "slug": "bright-c-glow-serum",
+            "code": "4100101",
+            "name": "Bright C Glow Serum",
+            "brand": "Glossy",
+            "category": "Serums",
+            "size": "30 ml",
+            "price": 3900,
+            "retailPrice": 3900,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A fresh, fast-absorbing vitamin C serum that brightens a dull complexion and helps even out the look of skin tone.",
+            "usage": "Apply 3–4 drops to clean face and neck every morning. Follow with moisturiser and SPF.",
+            "recommendations": "Store away from direct sunlight. Always follow with sunscreen during the day.",
+            "goldenRules": "Vegan formula. Fragrance-free. Packed in recyclable plastic.",
+            "results": "A brighter, more even-looking complexion with a soft glow.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "capsule",
+                "body": "#f07a1c",
+                "cap": "#f7f5f2",
+                "ink": "#ffffff",
+                "line": "Bright C",
+                "sub": "Glow Serum"
+            }
+        },
+        {
+            "slug": "peptide-bounce-serum",
+            "code": "4100102",
+            "name": "Peptide Bounce Serum",
+            "brand": "Glossy",
+            "category": "Serums",
+            "size": "30 ml",
+            "price": 4500,
+            "retailPrice": 4500,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A silky peptide serum that cushions skin with hydration and helps it look firmer and more supple.",
+            "usage": "Smooth over face and neck morning and evening, before moisturiser.",
+            "recommendations": "Suitable for all skin types. Patch test before first use.",
+            "goldenRules": "Vegan formula. Fragrance-free.",
+            "results": "Skin that feels bouncier and looks smoother.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "capsule",
+                "body": "#b49ae0",
+                "cap": "#f7f5f2",
+                "ink": "#ffffff",
+                "line": "Peptide",
+                "sub": "Bounce Serum"
+            }
+        },
+        {
+            "slug": "lumiere-brightening-drops",
+            "code": "4100103",
+            "name": "Lumière Brightening Drops",
+            "brand": "Glossy",
+            "category": "Serums",
+            "size": "30 ml",
+            "price": 3200,
+            "retailPrice": 3200,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "Weightless brightening drops with niacinamide that soften the look of dark spots and leave a luminous finish.",
+            "usage": "Press 3 drops into clean skin morning and evening.",
+            "recommendations": "Avoid the eye area. Use sunscreen during the day.",
+            "goldenRules": "Vegan formula. Free from parabens.",
+            "results": "A clearer, more radiant-looking complexion.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "dropper",
+                "body": "#f4f4f2",
+                "cap": "#c9ccd0",
+                "ink": "#5b5f66",
+                "accent": "#d5d8dc",
+                "line": "Lumière",
+                "sub": "Brightening Drops"
+            }
+        },
+        {
+            "slug": "golden-hour-night-elixir",
+            "code": "4100104",
+            "name": "Golden Hour Night Elixir",
+            "brand": "Glossy",
+            "category": "Serums",
+            "size": "30 ml",
+            "price": 5800,
+            "retailPrice": 5800,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A rich overnight elixir of botanical oils and squalane that nourishes deeply while you sleep.",
+            "usage": "Warm 2 pumps between your fingertips and press onto the face as the last step of your evening routine.",
+            "recommendations": "For external use only. Keep the pump clean and closed after use.",
+            "goldenRules": "Vegan formula. Airless pump keeps the formula fresh.",
+            "results": "Skin that wakes up soft, comforted and glowing.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "elixir",
+                "body": "#e7b9a2",
+                "cap": "#e9c2ad",
+                "ink": "#6e4a3d",
+                "line": "Golden Hour",
+                "sub": "Night Elixir"
+            }
+        },
+        {
+            "slug": "aqua-cloud-cream",
+            "code": "4100105",
+            "name": "Aqua Cloud Cream",
+            "brand": "Glossy",
+            "category": "Moisturisers",
+            "size": "50 ml",
+            "price": 3400,
+            "retailPrice": 3400,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A whipped gel-cream with hyaluronic acid that floods skin with lightweight, long-lasting hydration.",
+            "usage": "Massage a pea-sized amount over face and neck morning and evening.",
+            "recommendations": "Close the lid tightly after use. Store at room temperature.",
+            "goldenRules": "Vegan formula. Fragrance-free.",
+            "results": "Plump, dewy, comfortable skin all day.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "jar",
+                "body": "#5ec4d3",
+                "cap": "#f7f7f5",
+                "ink": "#ffffff",
+                "line": "Aqua Cloud",
+                "sub": "Hydrating Cream"
+            }
+        },
+        {
+            "slug": "melt-away-cleansing-balm",
+            "code": "4100106",
+            "name": "Melt Away Cleansing Balm",
+            "brand": "Glossy",
+            "category": "Cleansers",
+            "size": "100 ml",
+            "price": 2800,
+            "retailPrice": 2800,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A sherbet-soft balm that melts into a silky oil, lifting make-up and sunscreen without stripping skin.",
+            "usage": "Massage onto dry skin, add a little water to emulsify, then rinse.",
+            "recommendations": "Use the spatula to keep the balm clean. Avoid contact with eyes.",
+            "goldenRules": "Vegan formula. Free from mineral oil.",
+            "results": "A clean, soft, comfortable finish.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "balm",
+                "body": "#f8f7f4",
+                "cap": "#eee3cf",
+                "ink": "#5b5f66",
+                "line": "Melt Away",
+                "sub": "Cleansing Balm"
+            }
+        },
+        {
+            "slug": "tea-leaf-clarifying-toner",
+            "code": "4100107",
+            "name": "Tea Leaf Clarifying Toner",
+            "brand": "Glossy",
+            "category": "Toners",
+            "size": "200 ml",
+            "price": 1900,
+            "retailPrice": 1900,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A gentle, alcohol-free toner with green tea that refreshes skin and helps keep shine in check.",
+            "usage": "Sweep over clean skin with a cotton pad, morning and evening.",
+            "recommendations": "Avoid the eye area. Discontinue use if irritation occurs.",
+            "goldenRules": "Vegan formula. Alcohol-free.",
+            "results": "Fresh, balanced, matte-looking skin.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "toner",
+                "body": "#f6f6f4",
+                "cap": "#f2f2f0",
+                "ink": "#5b5f66",
+                "accent": "#9fd3b4",
+                "line": "Tea Leaf",
+                "sub": "Clarifying Toner"
+            }
+        },
+        {
+            "slug": "second-skin-foundation",
+            "code": "4100108",
+            "name": "Second Skin Foundation",
+            "brand": "Glossy",
+            "category": "Foundation",
+            "size": "30 ml",
+            "price": 2450,
+            "retailPrice": 2900,
+            "discountRate": 16,
+            "inStock": true,
+            "isNew": false,
+            "description": "A buildable, long-wear liquid foundation with a soft-matte finish that blurs texture and looks like skin.",
+            "usage": "Shake well. Apply a small amount from the centre of the face outwards with a brush, sponge or fingertips.",
+            "recommendations": "Close the cap tightly after use. Patch test before first use.",
+            "goldenRules": "Vegan formula. Free from parabens.",
+            "results": "An even, natural-looking complexion that lasts all day.",
+            "defaultVariant": "4100102",
+            "variants": [
+                {
+                    "code": "4100101",
+                    "label": "Linen",
+                    "name": "Second Skin Foundation Linen",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#d2ae98"
+                    ]
+                },
+                {
+                    "code": "4100102",
+                    "label": "Sand",
+                    "name": "Second Skin Foundation Sand",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#bd966f"
+                    ]
+                },
+                {
+                    "code": "4100103",
+                    "label": "Honey",
+                    "name": "Second Skin Foundation Honey",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#b38f77"
+                    ]
+                },
+                {
+                    "code": "4100104",
+                    "label": "Caramel",
+                    "name": "Second Skin Foundation Caramel",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#a77e5e"
+                    ]
+                },
+                {
+                    "code": "4100105",
+                    "label": "Toffee",
+                    "name": "Second Skin Foundation Toffee",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#947058"
+                    ]
+                },
+                {
+                    "code": "4100106",
+                    "label": "Mocha",
+                    "name": "Second Skin Foundation Mocha",
+                    "price": 2450,
+                    "retailPrice": 2900,
+                    "discountRate": 16,
+                    "inStock": true,
+                    "colors": [
+                        "#83604a"
+                    ]
+                }
+            ],
+            "model": {
+                "kind": "foundation",
+                "body": "#c19672",
+                "cap": "#f6efe2",
+                "ink": "#ffffff",
+                "line": "SKIN",
+                "sub": "Second Skin",
+                "shade": "#bd966f"
+            }
+        },
+        {
+            "slug": "velvet-cream-lipstick",
+            "code": "4100109",
+            "name": "Velvet Cream Lipstick",
+            "brand": "Glossy",
+            "category": "Lipstick",
+            "size": "4 g",
+            "price": 1300,
+            "retailPrice": 1600,
+            "discountRate": 19,
+            "inStock": true,
+            "isNew": false,
+            "description": "A creamy, comfortable lipstick that glides on with rich colour and a soft satin finish.",
+            "usage": "Apply from the centre of the lips outwards. Layer for more intensity.",
+            "recommendations": "Store away from heat and direct sunlight.",
+            "goldenRules": "Vegan formula. Free from parabens.",
+            "results": "Soft, cared-for lips with colour that stays.",
+            "defaultVariant": "4100201",
+            "variants": [
+                {
+                    "code": "4100201",
+                    "label": "Peony",
+                    "name": "Velvet Cream Lipstick Peony",
+                    "price": 1300,
+                    "retailPrice": 1600,
+                    "discountRate": 19,
+                    "inStock": true,
+                    "colors": [
+                        "#ff698a"
+                    ]
+                },
+                {
+                    "code": "4100202",
+                    "label": "Blush Petal",
+                    "name": "Velvet Cream Lipstick Blush Petal",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#e77079"
+                    ]
+                },
+                {
+                    "code": "4100203",
+                    "label": "Rosewood",
+                    "name": "Velvet Cream Lipstick Rosewood",
+                    "price": 1300,
+                    "retailPrice": 1600,
+                    "discountRate": 19,
+                    "inStock": true,
+                    "colors": [
+                        "#bb3d3e"
+                    ]
+                },
+                {
+                    "code": "4100204",
+                    "label": "Black Cherry",
+                    "name": "Velvet Cream Lipstick Black Cherry",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#8b0307"
+                    ]
+                },
+                {
+                    "code": "4100205",
+                    "label": "Bare Pink",
+                    "name": "Velvet Cream Lipstick Bare Pink",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#ee7878"
+                    ]
+                },
+                {
+                    "code": "4100206",
+                    "label": "Paprika",
+                    "name": "Velvet Cream Lipstick Paprika",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#e05b43"
+                    ]
+                },
+                {
+                    "code": "4100207",
+                    "label": "Candy",
+                    "name": "Velvet Cream Lipstick Candy",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#ff5d5d"
+                    ]
+                },
+                {
+                    "code": "4100208",
+                    "label": "Flamingo",
+                    "name": "Velvet Cream Lipstick Flamingo",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#fc526a"
+                    ]
+                },
+                {
+                    "code": "4100209",
+                    "label": "Ruby",
+                    "name": "Velvet Cream Lipstick Ruby",
+                    "price": 1200,
+                    "retailPrice": 1600,
+                    "discountRate": 25,
+                    "inStock": true,
+                    "colors": [
+                        "#d90000"
+                    ]
+                },
+                {
+                    "code": "4100210",
+                    "label": "Poppy",
+                    "name": "Velvet Cream Lipstick Poppy",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#ff241a"
+                    ]
+                },
+                {
+                    "code": "4100211",
+                    "label": "Coral Reef",
+                    "name": "Velvet Cream Lipstick Coral Reef",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#ff6653"
+                    ]
+                },
+                {
+                    "code": "4100212",
+                    "label": "Peach Nude",
+                    "name": "Velvet Cream Lipstick Peach Nude",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#ff9576"
+                    ]
+                },
+                {
+                    "code": "4100213",
+                    "label": "Berry Kiss",
+                    "name": "Velvet Cream Lipstick Berry Kiss",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": false,
+                    "colors": [
+                        "#e75e6e"
+                    ]
+                },
+                {
+                    "code": "4100214",
+                    "label": "Grapefruit",
+                    "name": "Velvet Cream Lipstick Grapefruit",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": false,
+                    "colors": [
+                        "#ff6c66"
+                    ]
+                },
+                {
+                    "code": "4100215",
+                    "label": "Sorbet",
+                    "name": "Velvet Cream Lipstick Sorbet",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": false,
+                    "colors": [
+                        "#f47f81"
+                    ]
+                },
+                {
+                    "code": "4100216",
+                    "label": "Apricot",
+                    "name": "Velvet Cream Lipstick Apricot",
+                    "price": 1600,
+                    "retailPrice": 1600,
+                    "discountRate": 0,
+                    "inStock": false,
+                    "colors": [
+                        "#f87761"
+                    ]
+                }
+            ],
+            "model": {
+                "kind": "lipstick",
+                "body": "#f3efe6",
+                "cap": "#f3efe6",
+                "ink": "#b7ad9f",
+                "shade": "#ff698a"
+            }
+        },
+        {
+            "slug": "flutter-lash-mascara",
+            "code": "4100110",
+            "name": "Flutter Lash Mascara",
+            "brand": "Glossy",
+            "category": "Mascara",
+            "size": "10 ml",
+            "price": 1400,
+            "retailPrice": 1800,
+            "discountRate": 22,
+            "inStock": true,
+            "isNew": false,
+            "description": "A lengthening mascara with a precision brush that separates every lash for soft, fluttery definition.",
+            "usage": "Wiggle the brush from root to tip. Build up a second coat while still wet.",
+            "recommendations": "Replace three months after opening. Do not share eye products.",
+            "goldenRules": "Vegan formula.",
+            "results": "Longer, defined lashes without clumps.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "mascara",
+                "body": "#151515",
+                "cap": "#eef2f4",
+                "ink": "#ffffff",
+                "line": "FLUTTER"
+            }
+        },
+        {
+            "slug": "cheek-duo",
+            "code": "4100111",
+            "name": "Cheek Duo",
+            "brand": "Glossy",
+            "category": "Blush",
+            "size": "2 × 5 g",
+            "price": 2600,
+            "retailPrice": 2600,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "Two airy, blendable powder shades in one palette — wear them alone or layered for a natural flush.",
+            "usage": "Sweep the lighter shade over the apples of the cheeks, then add the deeper shade for definition.",
+            "recommendations": "Use a clean brush. Close the palette after use.",
+            "goldenRules": "Vegan formula. Talc-free.",
+            "results": "A soft, natural-looking flush that lasts.",
+            "defaultVariant": "4100301",
+            "variants": [
+                {
+                    "code": "4100301",
+                    "label": "Peony Pop",
+                    "name": "Cheek Duo Peony Pop",
+                    "price": 2600,
+                    "retailPrice": 2600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#d8617f",
+                        "#c94761"
+                    ]
+                },
+                {
+                    "code": "4100302",
+                    "label": "Toffee Glow",
+                    "name": "Cheek Duo Toffee Glow",
+                    "price": 2600,
+                    "retailPrice": 2600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#935c43",
+                        "#7f5744"
+                    ]
+                },
+                {
+                    "code": "4100303",
+                    "label": "Rosewood",
+                    "name": "Cheek Duo Rosewood",
+                    "price": 2600,
+                    "retailPrice": 2600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#aa6f62",
+                        "#8b4944"
+                    ]
+                },
+                {
+                    "code": "4100304",
+                    "label": "Cocoa",
+                    "name": "Cheek Duo Cocoa",
+                    "price": 2600,
+                    "retailPrice": 2600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#7d5242",
+                        "#6c4b3e"
+                    ]
+                },
+                {
+                    "code": "4100305",
+                    "label": "Coral Crush",
+                    "name": "Cheek Duo Coral Crush",
+                    "price": 2600,
+                    "retailPrice": 2600,
+                    "discountRate": 0,
+                    "inStock": true,
+                    "colors": [
+                        "#c75955",
+                        "#bb504d"
+                    ]
+                }
+            ],
+            "model": {
+                "kind": "blushduo",
+                "body": "#f0656f",
+                "cap": "#ee5a66",
+                "ink": "#ffd9dc",
+                "shade": "#d8617f",
+                "shade2": "#c94761"
+            }
+        },
+        {
+            "slug": "buff-blend-foundation-brush",
+            "code": "4100112",
+            "name": "Buff & Blend Foundation Brush",
+            "brand": "Glossy",
+            "category": "Brushes",
+            "size": null,
+            "price": 1800,
+            "retailPrice": 1800,
+            "discountRate": 0,
+            "inStock": true,
+            "isNew": false,
+            "description": "A dense, flat-top synthetic brush that buffs liquid and cream foundation into a seamless finish.",
+            "usage": "Dot foundation over the face and buff outwards in small circles.",
+            "recommendations": "Wash weekly with a mild soap and leave to dry flat.",
+            "goldenRules": "Vegan synthetic bristles. Aluminium ferrule.",
+            "results": "A smooth, streak-free base.",
+            "defaultVariant": null,
+            "variants": [],
+            "model": {
+                "kind": "brush",
+                "body": "#efe6d6",
+                "cap": "#d7d9dc",
+                "ink": "#b9ab93",
+                "shade": "#e6d6c4"
+            }
+        }
+    ]
+}

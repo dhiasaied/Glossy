@@ -1,0 +1,20 @@
+{% set shades = products|reduce((n, p) => n + p.variants|length, 0) %}
+{% set categories = products|map(p => p.category)|reduce((list, c) => c in list ? list : list|merge([c]), []) %}
+<section class="philosophy" id="philosophy" aria-labelledby="philo-title">
+    <p class="eyebrow">Philosophy</p>
+    <h2 class="philosophy__text" id="philo-title" data-split>
+        Fewer steps, better formulas, and a shelf you actually want to look at. Glossy makes skincare and make-up feel like a little ritual — never a chore.
+    </h2>
+    <div class="philosophy__stats">
+        <div><b data-count="{{ products|length }}">0</b><span>Glossy essentials on the counter</span></div>
+        <div><b data-count="{{ shades }}">0</b><span>shades to match every mood</span></div>
+        <div><b data-count="{{ categories|length }}">0</b><span>steps in a complete ritual, from serum to brush</span></div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+            {% for i in 1..2 %}
+                <span>Hydrate</span><i>✦</i><span>Cleanse</span><i>✦</i><span>Glow</span><i>✦</i><span>Glossy</span><i>✦</i><span>Repeat</span><i>✦</i>
+            {% endfor %}
+        </div>
+    </div>
+</section>

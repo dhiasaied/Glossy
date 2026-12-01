@@ -1,0 +1,30 @@
+{% import 'boutique/_macros.html.twig' as m %}
+<section class="edit" id="edit" aria-labelledby="edit-title">
+    <header class="section-head">
+        <p class="eyebrow">The edit</p>
+        <h2 class="section-head__title" id="edit-title">{{ products|length }} Glossy icons your <em>shelf</em> is missing.</h2>
+    </header>
+    <div class="edit__grid">
+        {% for p in products %}
+            <article class="card" data-slug="{{ p.slug }}">
+                <div class="card__view" data-view="card" data-slug="{{ p.slug }}" role="button" tabindex="0" aria-label="Open {{ p.name }}">
+                    {% if p.discountRate > 0 %}<span class="card__badge">−{{ p.discountRate }}%</span>{% endif %}
+                </div>
+                <div class="card__body">
+                    <p class="card__cat">{{ p.brand }} · {{ p.category }}{% if p.size %} · {{ p.size }}{% endif %}</p>
+                    <h3 class="card__name">{{ p.name }}</h3>
+                    {% if p.variants is not empty %}
+                        <div class="card__shades" aria-label="{{ p.variants|length }} shades">
+                            {% for v in p.variants|slice(0, 8) %}<i style="background: {{ v.colors[0] ?? p.model.shade ?? '#ccc' }}" title="{{ v.label }}"></i>{% endfor %}
+                            {% if p.variants|length > 8 %}<small>+{{ p.variants|length - 8 }}</small>{% endif %}
+                        </div>
+                    {% endif %}
+                    <div class="card__foot">
+                        {{ m.price(p) }}
+                        <button class="card__add" type="button" data-add="{{ p.slug }}" aria-label="Add {{ p.name }} to bag">Add +</button>
+                    </div>
+                </div>
+            </article>
+        {% endfor %}
+    </div>
+</section>

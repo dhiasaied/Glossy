@@ -1,0 +1,42 @@
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-name" hidden>
+    <div class="detail__backdrop"></div>
+    <div class="detail__layout">
+        <div class="detail__viewer" data-view="studio">
+            <span class="detail__drag">Drag to rotate</span>
+            <div class="detail__nav">
+                <button class="stepper__btn" type="button" id="detail-prev" aria-label="Previous product">‹</button>
+                <button class="stepper__btn" type="button" id="detail-next" aria-label="Next product">›</button>
+            </div>
+        </div>
+        <div class="detail__panel" data-lenis-prevent>
+            <button class="detail__close" type="button" id="detail-close" aria-label="Close product">✕</button>
+            <div class="detail__card">
+                <p class="eyebrow" id="detail-cat"></p>
+                <h2 class="detail__name" id="detail-name"></h2>
+                <div class="detail__price" id="detail-pricebox"></div>
+                <p class="detail__desc" id="detail-desc"></p>
+
+                <fieldset class="shades" id="detail-shades-wrap">
+                    <legend>Shade · <span id="detail-shade-name"></span></legend>
+                    <div class="shades__list" id="detail-shades" role="radiogroup"></div>
+                </fieldset>
+
+                <div class="detail__buy">
+                    <div class="qty" role="group" aria-label="Quantity">
+                        <button type="button" data-qty="-1" aria-label="Decrease">−</button>
+                        <output id="detail-qty">1</output>
+                        <button type="button" data-qty="1" aria-label="Increase">+</button>
+                    </div>
+                    <button class="btn btn--plum btn--grow" type="button" id="detail-add">Add to bag · <span id="detail-price"></span></button>
+                </div>
+                <button class="btn btn--ghost btn--full" type="button" id="detail-buy">Buy now</button>
+                <p class="detail__code" id="detail-code"></p>
+            </div>
+
+            <section class="notes" aria-labelledby="notes-title">
+                <h3 id="notes-title">The beauty notes.</h3>
+                <div class="notes__list" id="detail-notes"></div>
+            </section>
+        </div>
+    </div>
+</div>
